@@ -1,9 +1,10 @@
-:For the moment, only clients can be synchronized, one by one from each client page.
+What's working :
 TODO list
 
 * Translate code into english
 * i18n
 * rewrite cron
+* synchronise clients : 
 * synchronize orders
 * synchornize products
 * synchronize billes
