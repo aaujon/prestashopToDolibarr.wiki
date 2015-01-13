@@ -1,6 +1,6 @@
+
 What's working ::
-* synchro of a client from it's page
-* synchronisation for all clients
+* synchronisation of clients and products
 
 TODO list
 
@@ -8,7 +8,6 @@ TODO list
 * i18n
 * rewrite cron
 * synchronize orders
-* synchornize products
-* synchronize billes
+* synchronize invoices
 * use ajax for long synchronisation
 
